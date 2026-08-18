@@ -402,51 +402,6 @@ AI-Product-Feature-Prioritization/
 ├── requirements.txt
 ├── README.md
 │
-# 🖥️ Dashboard Screenshots
-
-> 📌 Click any dashboard image to open the full-size screenshot.
-
-### 📊 Dashboard 1 — Executive Overview
-
-[![Dashboard 1](screenshots/dashboard1.png)](screenshots/dashboard1.png)
-
-### 📈 Dashboard 2 — Feature Analytics
-
-[![Dashboard 2](screenshots/dashboard2.png)](screenshots/dashboard2.png)
-
-### 🎯 Dashboard 3 — Impact vs Effort
-
-[![Dashboard 3](screenshots/dashboard3.png)](screenshots/dashboard3.png)
-
-### 📊 Dashboard 4 — RICE Analysis
-
-[![Dashboard 4](screenshots/dashboard4.png)](screenshots/dashboard4.png)
-
-### 👥 Dashboard 5 — Customer Demand
-
-[![Dashboard 5](screenshots/dashboard5.png)](screenshots/dashboard5.png)
-
-### 😊 Dashboard 6 — Customer Sentiment
-
-[![Dashboard 6](screenshots/dashboard6.png)](screenshots/dashboard6.png)
-
-### 💰 Dashboard 7 — Revenue Analysis
-
-[![Dashboard 7](screenshots/dashboard7.png)](screenshots/dashboard7.png)
-
-### 🗺️ Dashboard 8 — Product Roadmap
-
-[![Dashboard 8](screenshots/dashboard8.png)](screenshots/dashboard8.png)
-
-### 🤖 Dashboard 9 — AI Recommendations
-
-[![Dashboard 9](screenshots/dashboard9.png)](screenshots/dashboard9.png)
-
-### 📋 Dashboard 10 — Feature Backlog
-
-[![Dashboard 10](screenshots/dashboard10.png)](screenshots/dashboard10.png)
-
----
 
 # ▶️ Running the Project Locally
 
